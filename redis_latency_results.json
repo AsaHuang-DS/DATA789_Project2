@@ -1,0 +1,22 @@
+{
+  "single_get": {
+    "n": 1000,
+    "latency_ms": {
+      "p50": 0.246,
+      "p95": 0.428,
+      "p99": 0.695,
+      "max": 0.994
+    }
+  },
+  "batch_mget": {
+    "n_calls": 20,
+    "batch_size": 50,
+    "note": "latency per call, covering `batch_size` customers each",
+    "latency_ms": {
+      "p50": 0.493,
+      "p95": 0.666,
+      "p99": 0.756,
+      "max": 0.756
+    }
+  }
+}

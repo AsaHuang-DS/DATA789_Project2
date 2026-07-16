@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment
+.env
+
+# Generated/reproducible artifacts (regenerated via README's setup steps —
+# see `python data/generate_seed.py` and `python -m src.models.train`)
+data/seed_transactions.csv
+models/*.pkl
+!models/.gitkeep
+
+# Load-test / benchmark output
+results.json
+redis_latency_results.json
+
+# Editor / OS
+.DS_Store
+*.bak
+
+# nginx.conf.bak is created by switch_traffic.sh's sed -i.bak on macOS
+deployment/nginx/*.bak
